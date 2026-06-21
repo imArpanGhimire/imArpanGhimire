@@ -1,10 +1,11 @@
-A full-stack developer with experience working with the MERN stack. Currently working on developing QR-based systems for restaurant menus.
+I'm a MERN stack developer who enjoys turning ideas into real, usable web applications.
 
-Looking to collaborate on production-level web applications with good experience in the frontend and backend architecture.
+Recently, I completed the frontend of a restaurant website featuring a modern UI and QR-based menu system. Currently, I'm working on a rental platform where I'm focusing on backend development, authentication, authorization, database design, and building scalable APIs.
 
-Focusing on backend scalability, authentication mechanisms, and clean React-based UI design patterns.
+I enjoy learning by building projects from scratch and understanding how things work behind the scenes rather than just making them work. My goal is to become a well-rounded full-stack developer with strong foundations in both frontend and backend development.
 
-A passionate individual with a love for developing simple ideas into clean and modern digital products.
+Always open to learning, collaborating, and working on projects that solve real problems.
+
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/arpan.ghimire.2005) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/arpan-ghimire-2653932a1/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/SewyyyRMFC) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:arpancalma@gmail.com) 
